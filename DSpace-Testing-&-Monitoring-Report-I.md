@@ -1,6 +1,7 @@
+<p align="center">
 <b>Dspace Installation<br>
 Testing & Monitoring<br>
-For Week Ending 6/10/2017<b>
+For Week Ending 6/10/2017<b></p>
 
 <b>Testing using jmeter:
  - Number of users 300 - 500 on all DSpace accounts concurrently. 
@@ -12,4 +13,29 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Server 1: i-040bf243891253709</b>
 
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server1.png)
+
+  - <b>During Tests</b>:
+
+<b>Server 1: i-040bf243891253709</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server2.png)
+
+<b>Decrease Group Size has gone from Alarm to OK because  MemoryUtilization > 80 for 300 seconds</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server3.png)
+
+<b>Increase Group Size has gone from OK to Alarm because  MemoryUtilization >= 90 for 300 seconds. We expect an instance to be added to our Group</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server4.png)
+
+<b>Confirmation that an instance to be added to our Group</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server5.png)
+
+<b>See CloudWatch Dashboards for the respective servers over time</b>
+
+<b>Server1:i-040bf243891253709</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server6.png)
 
