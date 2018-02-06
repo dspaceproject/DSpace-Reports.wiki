@@ -39,3 +39,45 @@ We monitored memory consumption before, during and after load testing. We create
 
 ![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server6.png)
 
+<b>Server 2: i-0403d34499d38d667</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server7.png)
+
+<b>Load is now shared between the 2 EC2 servers</>
+
+<b>Server 1: i-040bf243891253709</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server8.png)
+
+<b>Server 2: i-0403d34499d38d667</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server9.png)
+
+<b>A third EC2 Instance is added to our Group as Increase Group Size is still in Alarm state after 300s</b>
+
+<b>Server 3: i-0e9a378368fa078c5</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server10.png)
+
+<b>Confirmation that an instance to be added to our Group</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server11.png)
+
+<b>Load is now shared among 3 EC2 servers</b>
+
+<b>Server 1: i-040bf243891253709<b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server12.png)
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server13.png)
+
+<b>Server 2: i-0403d34499d38d667</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server14.png)
+
+
+
+
+
+
+
