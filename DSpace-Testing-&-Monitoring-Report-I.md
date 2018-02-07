@@ -13,73 +13,73 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Server 1: i-040bf243891253709</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server1.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server1.png)
 
   - <b>During Tests</b>:
 
 <b>Server 1: i-040bf243891253709</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server2.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server2.png)
 
 <b>Decrease Group Size has gone from Alarm to OK because  MemoryUtilization > 80 for 300 seconds</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server3.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server3.png)
 
 <b>Increase Group Size has gone from OK to Alarm because  MemoryUtilization >= 90 for 300 seconds. We expect an instance to be added to our Group</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server4.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server4.png)
 
 <b>Confirmation that an instance to be added to our Group</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server5.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server5.png)
 
 <b>See CloudWatch Dashboards for the respective servers over time</b>
 
 <b>Server1:i-040bf243891253709</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server6.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server6.png)
 
 <b>Server 2: i-0403d34499d38d667</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server7.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server7.png)
 
 <b>Load is now shared between the 2 EC2 servers</b>
 
 <b>Server 1: i-040bf243891253709</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server8.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server8.png)
 
 <b>Server 2: i-0403d34499d38d667</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server9.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server9.png)
 
 <b>A third EC2 Instance is added to our Group as Increase Group Size is still in Alarm state after 300s</b>
 
 <b>Server 3: i-0e9a378368fa078c5</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server10.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server10.png)
 
 <b>Confirmation that an instance to be added to our Group</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server11.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server11.png)
 
 <b>Load is now shared among 3 EC2 servers</b>
 
 <b>Server 1: i-040bf243891253709<b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server12.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server12.png)
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server13.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server13.png)
 
 <b>Server 2: i-0403d34499d38d667</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server14.png)
-<p align="center">
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server14.png)
+
 <b>Server 3: i-0e9a378368fa078c5</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server15.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server15.png)
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server16.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server16.png)
 
 <b>Issues</b>
  - Memory is a custom metric. 
@@ -108,7 +108,7 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Screenshot Before Testing</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server17.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server17.png)
 
 <b>After Testing</b>
 
@@ -129,7 +129,7 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Screenshot After Testing</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server18.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server18.png)
 
 <b>Issues</b>
  - It should be noted that grafana currently installed uses cloudwatch metrics therefore limited to default metrics. 
@@ -161,4 +161,4 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Screenshot (15 minutes Testing)</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server19.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace-Testing---Monitoring-Report-I/server19.png)
