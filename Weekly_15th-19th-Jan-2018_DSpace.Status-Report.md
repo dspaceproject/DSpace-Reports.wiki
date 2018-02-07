@@ -98,4 +98,36 @@ Pending
 <b>b) Github Repositories: </b>
 <br>Stores some packages/modules used as pre-requisites for dspace deployment:
 <br>
+<br><b>Serverless</b>-https://github.com/dspaceproject/serverless.git <br>
+<br><b>Apache</b>-https://github.com/dspaceproject/apache.git<br>
+<br><b>Tomcat</b>-https://github.com/dspaceproject/tomcat.git<br>
+<br><b>Dspace</b>-https://github.com/dspaceproject/dspace.git<br>
+<br></br>
+<b>2. s3 Bucket</b>
+<br>Stores manifests (which has  sensitive information such as passwords, rds endpoints etc) 
+The following sample manifests can be accessed through the provided pre-signed urls (expires in 72 hours):
+<br>
+<b>apache.pp</b>-<a href="https://puppet-serverless.s3.amazonaws.com/manifests/apache.pp?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516884510&Signature=m1lpsh97aZyf1VSirqW4PewKevY%3D">Apache Manifest With Virtual Hosts
+</a>
+<b>dspace.pp</b>- <a href="https://puppet-serverless.s3.amazonaws.com/manifests/dspace.pp?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516884455&Signature=d9j0LxNMBa%2Fn1nFI17L5fCOuWeg%3D">DSpace Account 1
+</a>
+<b>tomcat.pp</b>-<a href="https://puppet-serverless.s3.amazonaws.com/manifests/tomcat.pp?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516884408&Signature=LKKkY8Ezq8iZRTHOFLYaIQZ%2BTTE%3D"> Tomcat Instance 1
+</a>
+<b> d) CloudFormation Template: </b> 
+<br>Stored in s3 and can be accessed through the provided pre-signed url 
+(expires in 72 hours):<br>
+<b>CloudFormation</b> -<br> <a href="https://puppet-serverless.s3.amazonaws.com/cloudformation_template/dspace_project_staging_template.json?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516884254&Signature=XgRhwynQuAMYObBG4v5rtx53PgQ%3D"> Template
+</a><br>
+<b> e) Hiera Configuration Files: </b>
+<br> in s3 and can be accesStoredsed through the provided pre-signed urls 
+(expires in 72 hours):<br>
+<br><b>hiera.yaml</b>- <a href="https://puppet-serverless.s3.amazonaws.com/hiera.yaml?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516882281&Signature=HKtfkZJgZcjcpDrBfpCsM5rXqps%3D">Hiera</a><br>
+<br><b>site.pp</b>-<a href="https://puppet-serverless.s3.amazonaws.com/manifests/site.pp?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516882805&Signature=5Ozouuk15A5zcp5o3HdaOMHrwMw%3D">Dspace sites</a><br>
+<br><b>dspace.dddke.net.yaml</b>- <a href="https://puppet-serverless.s3.amazonaws.com/hieradata/dspace.dddke.net.yaml?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516882735&Signature=5O5JFVVjMQ%2Bhml6T599uXPTFzmw%3D">2 DSpace Accounts</a><br>
+<br><b>common.yaml</b>-<a href="https://puppet-serverless.s3.amazonaws.com/hieradata/common.yaml?AWSAccessKeyId=AKIAJO7I7ZRF7LON3JGQ&Expires=1516882588&Signature=xuOC1Jv5sJo46kPQZEixUDTFRj8%3D">Classes
+</a><br>
+
+
+
+
 
