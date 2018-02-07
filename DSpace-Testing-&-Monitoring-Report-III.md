@@ -42,7 +42,7 @@ Test Details
 <b>Analysis</b>
  - <b>CPU Utilization</b> 
 
-   - During test is CPU Average is =6.89%
+   - During test CPU Average is =6.89%
 
  - <b>Memory Utilization (Total 8 GiB)</b>
 
@@ -61,16 +61,11 @@ Test Details
 
  - <b>CPU Utilization</b> 
 
-   - During test is CPU Average is =12%
+   - During test CPU Average is =12%
 
  - <b>Memory Utilization (Total 8 GiB)</b>
 
    - During test memory Test Details
- - Users: 500
- - Duration: 1 hour
- - Instance type: t2.xlarge/16GB
- - DSpace Accounts: 15 accounts representing 3 sets each with 5 accounts
- - RDS: 3 each set with its own RDSutilization
    - Used Memory was = 2.01 GiB
 
  - <b>Throughput </b>
@@ -85,23 +80,13 @@ Test Details
 
  - <b>CPU Utilization</b> 
 
-   - During test is CPU Average is =13%
+   - During test CPU Average is =13%
 
  - <b>Memory Utilization (Total 8 GiB)</b>
 
    - During test memory utilization
    - Used Memory was = 3.48 GiB
-Test Details
- - Users: 500
- - Duration: 1 hour
- - Instance type: t2.xlarge/16GB
- - DSpace Accounts: 15 accounts representing 3 sets each with 5 accounts
- - RDS: 3 each set with its own RDSTest Details
- - Users: 500
- - Duration: 1 hour
- - Instance type: t2.xlarge/16GB
- - DSpace Accounts: 15 accounts representing 3 sets each with 5 accounts
- - RDS: 3 each set with its own RDS
+
  - <b>Throughput </b>
 
    - Read: During test Average =137 Bps
@@ -136,26 +121,182 @@ Test Details
 <b>Summary</b>
 
 <b>Set 1</b>
- - Before & after the test the Average CPU Utilization is normal averagely between 30 and 43 %. Handling the traffic.
+ - Before & after the test the <b>Average CPU Utilization</b> is normal averagely between <b>30</b> and <b>43 %</b>. Handling the traffic.
 
 ![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap8.png)
 
 <b>Set 2</b>
-
+ - Before & after the test the <b>Average CPU Utilization</b> is normal averagely between <b>19</b> and <b>44 %</b>. Handling the traffic.
 ![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap9.png)
 
+<b>Set 3</b>
+ - Before & after the test the <b>Average CPU Utilization</b> is high. At some point it hits <b>91 %</b>. I averages between <b>20 and 60 %</b>. DSpace accounts in Set 3 are installed on EBS and this explains the high CPU utilization. However, still handling the traffic. 
 
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap10.png)
 
+<b> b) Postgres CPU Metrics</b>
 
+<b>Before, During and After Testing</b>
 
+<b>Graphs</b>
 
+<b>Instance type</b>: t2.xlarge/8 GB
 
+<b>RDS Set 1</b>
 
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap11.png)
 
+<b>Analysis</b>
 
+ - <b>CPU Utilization</b> 
 
+   - During test CPU Average is =7%
 
+ - <b>Memory Utilization (Total 8 GiB)</b>
 
+   - During test memory utilization
+   - Used Memory was = 2.07 GiB
 
+ - <b>Throughput </b>
 
+   - Read: During test Average =137 Bps
 
+<b>RDS Set 2</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap12.png)
+
+<b>Analysis</b>
+
+ - <b>CPU Utilization</b> 
+
+   - During test CPU Average is =12%
+
+ - <b>Memory Utilization (Total 8 GiB)</b>
+
+   - During test memory utilization
+   - Used Memory was =3.4 GiB GiB
+
+ - <b>Throughput </b>
+
+   - Read: During test Average =2 kBps
+
+<b>RDS Set 3</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap13.png)
+
+<b>Analysis</b>
+
+ - <b>CPU Utilization</b> 
+
+   - During test CPU Average is =12%
+
+ - <b>Memory Utilization (Total 8 GiB)</b>
+
+   - During test memory utilization
+   - Used Memory was = 1.97 GiB GiB
+
+ - <b>Throughput </b>
+
+   - Read: During test Average =138 kBps
+
+<b> c) EFS MONITORING METRICS</b>
+
+<b>Before, During and After Testing</b>
+
+<b>Summary</b>
+
+ - During the test, EFS TotalIOBytes stood at an Average of <b>2 Bil</b>
+ - Throughput: 1,000,000,000 MilBytes/(5*60*1024*1024 Bytes) =,b>3.18MiB/s</b>
+ - File system size (in GB): 
+Dividing the average throughput number (in KB/s) by the baseline throughput number (50 KB/s/GiB)
+Apprx. Apprx. {(3255.21KiB/s)/(50 KB/s/GiB)} = <b>65.10GiB</b>
+ - The BurstCreditBalance despite dropping for 3 minutes it remains at an approximate <b>2.3 TB </b>
+ - At this point the number of connections that were hitting the EFS increased from<b> 3 to 8</b> with datawriteIO hitting an average of <b>669 MilBytes</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap14.png)
+
+<b> <h2> 3. DSPACE Traffic Testing 3</b>
+
+Test Details
+ - Users: 1000
+ - Duration: 2 hours
+ - Instance type: t2.xlarge/16GB
+ - DSpace Accounts: 15 accounts representing 3 sets each with 5 accounts
+ - RDS: 1 RDS with 15 databases for all the sets
+
+<b> a) Dspace ASG Monitoring -CPU Utilization</b>
+
+<b>Summary</b>
+
+<b>Set 1</b>
+ - Before & after the test the <b>Average CPU Utilization</b> is normal averagely between <b>41 and 45 %</b>. Handling the traffic.
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap15.png)
+
+<b>Set 2</b>
+ - Before & after the test the <b>Average CPU Utilization</b> is normal averagely between <b>35 and 53 %</b>. Handling the traffic.
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap16.png)
+
+<b>Set 3</b>
+ - Before & after the test the <b>Average CPU Utilization</b> is high. At some point it stays between <b>60 and 91 %</b> for 1 hour. Averages at 49 for the remaining 1hour. DSpace accounts in Set 3 are installed on EBS and this explains the high CPU utilization. However, still handling the traffic.
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap17.png)
+
+<b> b) Postgres CPU Metrics </b>
+
+<b>Before, During and After Testing</b>
+
+<b>Graphs </b>
+<b>Instance type</b>: t2.xlarge/8 GB
+<b>Single RDS for all sets</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap18.png)
+
+<b>Analysis</b>
+
+ - <b>CPU Utilization</b> 
+
+   - During test CPU Average is = 18 %
+
+ - <b>Memory Utilization (Total 8 GiB)</b>
+
+   - During test memory utilization
+   - Used Memory was = 1.48 GiB GiB
+
+ - <b>Throughput </b>
+
+   - Read: During test Average =193 kBps
+
+<b> c) EFS MONITORING METRICS</b>
+
+<b>Before, During and After Testing</b>
+
+<b>Summary</b>
+
+ - During the test, EFS TotalIOBytes stood at a maximum of <b>2 Bil</b> 
+ - Throughput: 2,000,000,000 MilBytes/(1*60*1024*1024 Bytes) =<b>31.78MiB/s</b>
+ - File system size (in GB): Dividing the average throughput number (in KB/s) by the baseline throughput number (50 KB/s/GiB) Apprx. {(32552.08KiB/s)/(50 KB/s/GiB)} = <b>651.04GiB</b>
+ - The BurstCreditBalance remains at an approximate <b>2.3 TB</b> 
+ - At this point the number of connections that were hitting the EFS increased from 3 to 7 with datawriteIO hitting an average of <b>690 MilBytes</b>
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap19.png)
+
+<b> d) EBS metrics</b>
+
+<b>Instance type</b>: r3.xlarge/30.5GB
+
+<b>Duration of testing</b>: 1 hour
+
+<b>Volume size</b>: 100GB
+
+<b>Set</b>: 3
+
+<b>Users</b>: 1000
+
+<b>Before, During and After Testing</b>
+
+<b>Summary</b>
+ - There is consistency in EBS performance during dspace accounts traffic testing
+
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cap20.png)
