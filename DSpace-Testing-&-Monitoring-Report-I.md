@@ -37,13 +37,13 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Server1:i-040bf243891253709</b>
 
-![alt text](https://github.com/dspaceproject/DSp<p align="center">ace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server6.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server6.png)
 
 <b>Server 2: i-0403d34499d38d667</b>
 
 ![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server7.png)
 
-<b>Load is now shared between the 2 EC2 servers</>
+<b>Load is now shared between the 2 EC2 servers</b>
 
 <b>Server 1: i-040bf243891253709</b>
 
