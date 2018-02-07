@@ -13,7 +13,7 @@ We monitored memory consumption before, during and after load testing. We create
 
 <b>Server 1: i-040bf243891253709</b>
 
-![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/server1.png)
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/DSpace-Testing-%26-Monitoring-Report-I/server1.png)
 
   - <b>During Tests</b>:
 
