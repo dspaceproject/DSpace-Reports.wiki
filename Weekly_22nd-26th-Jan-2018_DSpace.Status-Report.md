@@ -1,9 +1,7 @@
 <p align= "center">
-<b>Editing Weekly_15th 19th Jan 2018_DSpace.Status Report
-<br>DSpace Deployment in AWS<br>
-Weekly Status Report
-<br>For week ending 26/01/2018<br>
-</b>
+<b>DSpace Deployment in AWS<br>
+Weekly Status Report<br>
+For week ending 26/01/2018</b>
 
 
 | Milestone   | Planned Date| Actual Dates| comments
