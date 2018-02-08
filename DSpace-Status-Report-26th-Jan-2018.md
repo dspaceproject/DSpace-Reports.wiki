@@ -3,7 +3,6 @@
 Weekly Status Report<br>
 For week ending 26/01/2018</b>
 
-
 | Milestone   | Planned Date| Actual Dates| comments
 | ------------- |:-------------:| -----:|----------:|
 | <b> Category 6 </b>                         | 
@@ -30,22 +29,22 @@ For week ending 26/01/2018</b>
 Task 2: Monitoring  (continuation)
 
 **Accomplishment**
-<br>Ongoing tests to be done with configuration management<br>
+<br>Ongoing tests to be done with configuration management
 
 **Category 7's Summary**
-<br>Asynchronous component interaction experimentation & tests. <br>
+<br>Asynchronous component interaction experimentation & tests.
 
 **Imported data to DSpace accounts.**
-<br>**Accomplishment**<br>
-Complete
+<br>**Accomplishment**
+ - Complete
 
-<br><b>Category 8's Summary (Autoscaling Sets)</b><br>
+<b>Category 8's Summary (Autoscaling Sets)</b><br>
 Elasticity implementation to overall application architecture.
 
 <b>Tasks</b> 
 <br>Task 1: Auto Scaling Sets<br>
 
-<br><b>Accomplishment</b><br>
+<b>Accomplishment</b><br>
 Complete
 
 <b>Category 9's Summary</b>
@@ -59,43 +58,42 @@ Complete
 * CloudFormation: Complete template that creates 1 VPC, 3 subnets in 3 AZs, 1 Application Load Balancer, 3 Target Groups, 3 Launch Configurations (pulls the server initialisation script from github and S3), 3 Autoscaling Groups
 * Cron jobs/scripts: 
 1. Check for any changes in our modules on github and pulls them using git pull 
-1. Sync manifests in our private bucket on s3
+2. Sync manifests in our private bucket on s3
 
-<br><b>Serverless Puppet Environment (In progress)</b><br>
+<b>Serverless Puppet Environment (In progress)</b><br>
 The environment includes the following:
 * Setup repo for each Autoscaling Sets for handling various dspace accounts
 * Takes account of provisioning during Autoscaling for each Autoscaling-set (each autoscaling set handles a maximum number of accounts apprx. 5)
 * SSL Termination is done on the Elastic Load Balancer
 
-<br><b>Observations/Findings Summary</b><br>
-<br><b>Pending</b><br>
+<b>Observations/Findings Summary</b><br>
+<b>Pending</b><br>
 Conditional deployment of DSpace accounts on respective instance/different autoscaling sets
 
-<br><b>Accomplished<br></b>
+<b>Accomplished<br></b>
 Automated database creation (site.pp creates a database on the fly then installs DSpace accounts listed on DSpaceDirect_Sites:)
 
-<br><b>Findings</b><br>
+<b>Findings</b><br>
 Provisioning of a DSpace account using hiera now takes a shorter time (1 minute 30 seconds)
 
-<br><b>Category 10's Summary</b><br>
+<b>Category 10's Summary</b><br>
 Testing , Integration & Recommendations
 
-<br><b>Accomplishment</b><br>
+<b>Accomplishment</b><br>
 Ongoing tests/integration using puppet
 
-<br><b>Plans for next week</b><br>
+<<b>Plans for next week</b><br>
 Continue with Category 10
 
 <p align="center">
-<br>TOTAL COST OF OWNERSHIP<br>
+<b>TOTAL COST OF OWNERSHIP<br>
 ESTIMATES on AWS
 For
-<br>DSPACEDIRECT<br> 
+DSPACEDIRECT</b> 
 
-<br>Based on the the infrastructure that is to be setup by Cloudformation; below is total cost  estimation  of the resources to be used.<br>
+Based on the the infrastructure that is to be setup by Cloudformation; below is total cost  estimation  of the resources to be used.<br>
 <b>NOTE:</b> 
 <b>The Cost Estimation is based on Europe (Ireland) region and therefore price varies from one region to another</b>
-
 
 |No            | Resources     |No.of resources|Description|Cost Estimation option 1 |Costestimation option 2
 | ------------- |:-------------:| -------------:|----------:|------------------------:|--------------------:|
