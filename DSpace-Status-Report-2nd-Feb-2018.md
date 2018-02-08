@@ -101,3 +101,7 @@ Based on the the infrastructure that is to be setup by Cloudformation; below is 
 
 **NOTE:** The Cost Estimation is based on Europe (Ireland) region and therefore price varies from one region to another.
  
+
+|No            | Resources     |No.of resources|Description|Cost Estimation option 1 |Costestimation option 2
+| ------------- |:-------------:| -------------:|----------:|------------------------:|--------------------:|
+
