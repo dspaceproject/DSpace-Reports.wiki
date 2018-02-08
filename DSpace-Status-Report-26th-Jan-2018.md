@@ -48,11 +48,11 @@ Elasticity implementation to overall application architecture.
 Complete
 
 <b>Category 9's Summary</b>
-<br>Experimentation on automated installation & upgrade for the application architecture on AWS<br>
+<br>Experimentation on automated installation & upgrade for the application architecture on AWS
 
 <b>Accomplishment</b>
-* Puppet-labs Apache:  Complete installation and setup  of Apache with Tomcat vhosts
-* Puppet-labs Tomcat:  Complete installation and setup multiple Tomcat instances
+* Puppet-labs Apache: Complete installation and setup  of Apache with Tomcat vhosts
+* Puppet-labs Tomcat: Complete installation and setup multiple Tomcat instances
 * Puppet DSpace: Complete installation and setup of multiple DSpace accounts
 * Integration of puppet apache,tomcat & dspace modules: 1 Apache manifest, 1 Tomcat manifest, 1 DSpace manifests
 * CloudFormation: Complete template that creates 1 VPC, 3 subnets in 3 AZs, 1 Application Load Balancer, 3 Target Groups, 3 Launch Configurations (pulls the server initialisation script from github and S3), 3 Autoscaling Groups
