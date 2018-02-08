@@ -64,6 +64,6 @@ _N/B:  Each subdomain represents a different DSpace Instance._
   - **RDS.** We are using RDS Postgres DB Instance for our databases (dspacedb, dspacedb1 and dspacedb2)
   - **EFS.** We have successfully implemented and tested this, we have mounted the 3 dspace folders onto the EFS (/dspace, /dspace1 and /dspace2). This allows sharing of resources amongst EC2 Tomcat instances. 
 
-**Plans for next week **
+**Plans for next week**
 
 Continue with Category 6: Components & features isolation PoCs and Pilot testing
