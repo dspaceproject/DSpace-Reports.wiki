@@ -1,7 +1,7 @@
 <p align="center">
 <b>DSpace Deployment in AWS<br>
 Weekly Status Report<br>
-For week ending 08/12/2017</b>
+For week ending 01/12/2017</b>
 
 | **Milestone**      | **Planned Date**       | **Actual Date**  | **Comments** 
 | ------------- |:-------------:| -----:|    ------------        |
