@@ -88,6 +88,7 @@ Testing , Integration & Recommendations
 
 **Accomplishment**
  -  Ongoing tests/integration using puppet
+
 **Plans for next week**
  - Continue with Category 10
 
