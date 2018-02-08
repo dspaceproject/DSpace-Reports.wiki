@@ -82,7 +82,7 @@ Testing , Integration & Recommendations
 <b>Accomplishment</b><br>
 Ongoing tests/integration using puppet
 
-<<b>Plans for next week</b><br>
+<b>Plans for next week</b><br>
 Continue with Category 10
 
 <p align="center">
