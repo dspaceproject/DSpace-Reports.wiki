@@ -1,6 +1,7 @@
-**DSpace Deployment in AWS**<br>
-**Weekly Status Report**<br>
-**For week ending 05/01/2018**
+<p align="center">
+<b>DSpace Deployment in AWS<br>
+Weekly Status Report<br>
+For week ending 05/01/2018</b>
 
 | **Milestone**      | **Planned Date**       | **Actual Date**  | **Comments** 
 | ------------- |:-------------:| -----:|    ------------        |
