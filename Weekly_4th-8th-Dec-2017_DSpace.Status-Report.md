@@ -14,8 +14,6 @@ For week ending 08/12/2017</b>
 **Category 9**
 |**Task 4:** Experimentation on automated installation & upgrade for the application architecture on AWS| 27-Nov-17|8-Dec-17|In progress
 
-</p>
-
 **Week’s Plan**
 
 Category 6,7,8,9
