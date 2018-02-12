@@ -123,9 +123,9 @@ Reserved mode (1 year term with partial upfront.)|
 | | | | **Total Estimated Cost/Month** <br> `NOTE: Difference option 1 and option 2 is based on kind of RDS and ec2 instance type  will be used.`| **$ 1525.51**| **$ 1150.51**| **$ 694.074**| **$ 575.78**|**$ 794.94**|**$ 643.22**|
 
 **Assumptions:**
-1. Total No of dispace accounts is approximated for 15 Accounts.
+1. Total No of dspace accounts is approximated for 15 accounts.
 2. There are 5 dspace accounts running in each ec2 server.
 3. For Auto scaling activity will be approximated per/month:
 4. 3 Auto scaling sets. Each auto scaling set spinning up 1 instance (ec2 details above no.1 & 3) for a period of 8 hours/month. Total estimate for auto scaling activity (8 hrs * 3 ec2’s = 1 day/month)
-5. Monitoring tool: Datadog (Approximately 3 hosts/ servers)
+5. Monitoring tool: Datadog (Approximately 3 hosts/servers)
 6. Storage is based on assumption of EFS (1 TiB).
