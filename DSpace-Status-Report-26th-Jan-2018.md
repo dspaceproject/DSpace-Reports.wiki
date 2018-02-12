@@ -87,8 +87,8 @@ Continue with Category 10
 
 <p align="center">
 <b>TOTAL COST OF OWNERSHIP<br>
-ESTIMATES on AWS
-For
+ESTIMATES on AWS<br>
+For <br>
 DSPACEDIRECT</b> 
 
 Based on the the infrastructure that is to be setup by Cloudformation; below is total cost  estimation  of the resources to be used.<br>
@@ -102,19 +102,18 @@ Based on the the infrastructure that is to be setup by Cloudformation; below is 
 | 3 | EC2 Instances | 3 | Instance Type: t2.xlarge(4 vCPU, Storage: EBS only, Memory: 16GiB)OperatingSystem:LinuxUsage: 100 % Utilized /Month Each EC2 having 1 Elastic IPStorage: 50 GB/MonthSnapshot Storage:50 GB/month |  | $ 442.74 |
 | 4 | EC2 Auto scaling Activity with Option 2 | 3 | Instance Type: t2.xlarge(4 vCPU, Storage: EBS only, Memory:16 GiB )Operating System: Linux Usage: 8 hours/Month/EC2 Each EC2 having 1 Elastic IP Storage: 50 GB/Month Snapshot Storage:50 GB/month |  | $ 15.45 |
 | 6 | (ii) Aurora-PostgreSQL Compatible | 1 | DB Engine: Aurora PostgreSQL Compatible DB Class: db.r4.large Deployment: Multi-AZ Usage:100% Utilized/Month | | $ 234.79 |
-| 7 | VPC | 1 | No. of Connections: 1 Usage:100% Utilized/Month | $ 36 | $ 36 |
-| 8 | EFS |   | Usage: GiB/Month approximate 1 TiB * 0.30 | $ 307.2 | $ 307.2 |
+| 7 | VPC | 1 |No. of Connections: 1 Usage:100% Utilized/Month | $ 36 | $ 36 |
+| 8 | EFS |   |Usage: GiB/Month approximate 1 TiB * 0.30 | $ 307.2 | $ 307.2 |
 | 9 | Application Load Balancer | 1 | US East (N. Virginia and Ohio) and US West (Oregon) per Application Load Balancer-hour (or partial hour) $0.0225 * 30(days)=0.0225*24*30; | $ 16.2 /GB | $ 16.2 /GB
 | 10 | S3 | 1 Bucket | Storage : 10GB Utilized/Month | $  0.23 | $  0.23 |
 | 11 | Route53 |  | Hosted Zones: 1Standard Queries: 1 million/month | $  0.90 | $  0.90 |
 |    |   |   |    |    |   | 
 | 13 | Auto Scaling | 3 | Auto Scaling is free | Free | Free
-| 14 | Datadog |  | Monitoring tool Pro version: Core features plus alerting, custom metrics and more. Chat and email support. 15-month metric retention. For any number of hosts. Billed annually or $18 monthly With free trial for 14-days
-$ 15 per host, per month *(3) | $ 45 | $ 45 |
+| 14 | Datadog |  |Monitoring tool Pro version: Core features plus alerting, custom metrics and more. Chat and email support. 15-month metric retention. For any number of hosts. Billed annually or $18 monthly With free trial for 14-days $ 15 per host, per month *(3) | $ 45 | $ 45 |
 | 15 | AWS Support |  | AWS Support is a one-on-one, fast-response support channel to help you build and run applications on AWS Infrastructure Services. The cost here is based on AWS Support (Business pan).| $ 108.70 |$ 108.70
-|  |  |  | Total Estimated Cost/Month NOTE: Difference option 1 and option 2 is based on kind of RDS and ec2 instance type  will be used.| $ 1581.93 | $ 1207.21
+|  |  |  | **Total Estimated Cost/Month** <br> `NOTE: Difference option 1 and option 2 is based on kind of RDS and ec2 instance type  will be used.`| `$ 1581.93` | **$ 1207.21**
 
-<b>Assumptions :</b>
+<b>Assumptions:</b>
 * Total No of dispace accounts is approximated for 15 Accounts.
 * There are 5 dspace accounts running in each ec2 server.
 * For Auto scaling activity will be approximated per/month:
