@@ -103,8 +103,7 @@ Based on the the infrastructure that is to be setup by Cloudformation; below is 
 **NOTE:** The Cost Estimation is based on Europe (Ireland) region and therefore price varies from one region to another.
 
 
-| | | | | On-demand mode | On-demand mode |Reserved mode (3 years term with partial upfront.)| Reserved mode (3 years term with partial upfront.)|Reserved mode (1 year term with partial upfront.)| 
-Reserved mode (1 year term with partial upfront.)|
+| | | | | On-demand mode | |Reserved mode (3 years term with partial upfront.)| |Reserved mode (1 year term with partial upfront.)| |
 | ------- |:--------:|-------:|----------:|---------:|--------:|--------:|------:|------:|-----:|
 |**No** | **Resources**|**No.of resources**|**Description**|**Cost Estimation option 1**|**Cost Estimation option 2**|**Cost Estimation Option 1a**| **Cost Estimation Option 2a**|**Cost Estimation Option 1c**| **Cost Estimation Option 2c**|
 |  1 | EC2 Instances **Option 1** | 3 |Instance Type: t2.2xlarge (8 vCPU, Storage: EBS only, Memory: 32  GiB) Operating System: Linux Usage: 100 % Utilized/Month Each EC2 having 1 Elastic IP Storage: 50 GB/Month Snapshot Storage:50 GB/month | $ 815.16|  | $ 205.41|  | $ 295.86 |  |
