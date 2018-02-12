@@ -84,7 +84,7 @@ Experimentation on automated installation & upgrade for the application architec
 
 ### **Category 10's Summary**
 
-Testing , Integration & Recommendations
+Testing, Integration & Recommendations
 
 **Accomplishment**
  -  Ongoing tests/integration using puppet
@@ -121,3 +121,11 @@ Reserved mode (1 year term with partial upfront.)|
 |12|Auto Scaling |3 |Auto Scaling is free|Free|Free|Free| Free| Free| Free|
 |13|Datadog| |Monitoring tool Pro version: Core features plus alerting, custom metrics and more. Chat and email support. 15-month metric retention. For any number of hosts. Billed annually or $18 monthly With free trial for 14-days| $ 15 per host, per month *(3)| $ 45|$ 45| $ 45|$ 45|$ 45|$ 45|
 | | | | **Total Estimated Cost/Month** <br> `NOTE: Difference option 1 and option 2 is based on kind of RDS and ec2 instance type  will be used.`| **$ 1525.51**| **$ 1150.51**| **$ 694.074**| **$ 575.78**|**$ 794.94**|**$ 643.22**|
+
+**Assumptions:**
+1. Total No of dispace accounts is approximated for 15 Accounts.
+2. There are 5 dspace accounts running in each ec2 server.
+3. For Auto scaling activity will be approximated per/month:
+4. 3 Auto scaling sets. Each auto scaling set spinning up 1 instance (ec2 details above no.1 & 3) for a period of 8 hours/month. Total estimate for auto scaling activity (8 hrs * 3 ec2’s = 1 day/month)
+5. Monitoring tool: Datadog (Approximately 3 hosts/ servers)
+6. Storage is based on assumption of EFS (1 TiB).
