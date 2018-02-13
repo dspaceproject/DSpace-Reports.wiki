@@ -111,7 +111,7 @@ Based on the the infrastructure that is to be setup by Cloudformation; below is 
 | 13 | Auto Scaling | 3 | Auto Scaling is free | Free | Free
 | 14 | Datadog |  |Monitoring tool Pro version: Core features plus alerting, custom metrics and more. Chat and email support. 15-month metric retention. For any number of hosts. Billed annually or $18 monthly With free trial for 14-days $ 15 per host, per month *(3) | $ 45 | $ 45 |
 | 15 | AWS Support |  | AWS Support is a one-on-one, fast-response support channel to help you build and run applications on AWS Infrastructure Services. The cost here is based on AWS Support (Business pan).| $ 108.70 |$ 108.70
-|  |  |  | **Total Estimated Cost/Month** <br> `NOTE: Difference option 1 and option 2 is based on kind of RDS and ec2 instance type  will be used.`| `$ 1581.93` | **$ 1207.21**
+|  |  |  | **Total Estimated Cost/Month** <br> `NOTE: Difference option 1 and option 2 is based on kind of RDS and ec2 instance type  will be used.`| **$ 1581.93** | **$ 1207.21**
 
 <b>Assumptions:</b>
 * Total No of dispace accounts is approximated for 15 Accounts.
