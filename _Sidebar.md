@@ -10,7 +10,7 @@
 **NOV 2017:**
   - [DSpace Status Report 3rd Nov 2017](https://github.com/dspaceproject/DSpace-Reports/wiki/DSpace-Status-Report-3rd-Nov-2017)
   - [DSpace Status Report 17th Nov 2017](https://github.com/dspaceproject/DSpace-Reports/wiki/DSpace-Status-Report-17th-Nov-2017)
-  - [DSpace Status Report 24th Nov 2017]https://github.com/dspaceproject/DSpace-Reports/wiki/DSpace-Status-Report-24th-Nov-2017()
+  - [DSpace Status Report 24th Nov 2017](https://github.com/dspaceproject/DSpace-Reports/wiki/DSpace-Status-Report-24th-Nov-2017)
 
 **DEC 2017:**
  - [DSpace Status Report 1st Dec 2017](https://github.com/dspaceproject/DSpace-Reports/wiki/DSpace-Status-Report-1st-Dec-2017)
