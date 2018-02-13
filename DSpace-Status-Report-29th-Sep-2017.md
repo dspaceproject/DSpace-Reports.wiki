@@ -48,10 +48,9 @@ Making use of the following AWS services:
     - http://dspace1.dddke.net (2nd DSpace running on Tomcat 2 - port 8081)
     - http://dspace2.dddke.net (3rd DSpace running on Tomcat 3 - port 8082)
 
-               DSpace can be accessed via the 3 subdomains using the following credentials:
-                         Email: dspace.project@digitaldividedata.com 
-                           
-               N/B:  Each subdomain represents a different DSpace Instance.
+ - DSpace can be accessed via the 3 subdomains using the following credentials:<br>
+   - Email: dspace.project@digitaldividedata.com 
+  - N/B:  Each subdomain represents a different DSpace Instance.
 
 * <b>ELB.</b> We have an internet-facing ELB which routes traffic to our Tomcat EC2 servers. We are using the sticky session feature (session affinity) enabling the load balancer to bind a user's session to a specific instance. 
 * <b>EC2.</b> We have Apache, Tomcat and DSpace setup and installed. We have also configured Apache virtual hosting to serve requests from our subdomains. Tomcat is configured to serve up  web applications (webapps) from the respective DSpace installation directory mounted on EFS (/efs) as (/efs/dspace, /efs/dspace1, /efs/dspace2)
