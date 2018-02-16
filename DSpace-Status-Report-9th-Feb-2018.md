@@ -111,12 +111,6 @@ CPU Before the test
 
 ![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cpu7.png)
 
+### **Draft Architecture**
 
-
-
-
-
-
-
-
-
+![alt text](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Testing%20-%20Monitoring%20Report%20III/cpu8.png)
