@@ -94,6 +94,6 @@ DSpace Accounts: 5
 
 ![image](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Weekly%20Report%203rd%20Nov/space18.png)
 
-**_Instance was terminated _**
+**_Instance was terminated_**
 
 ![image](https://github.com/dspaceproject/DSpace-Reports/blob/master/DSpace%20Weekly%20Report%203rd%20Nov/space19.png)
